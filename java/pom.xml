@@ -8,7 +8,7 @@
   <version>0.1.0</version>
   <packaging>jar</packaging>
   <name>Crawlora Kick Java Client</name>
-  <description>Java client for Crawlora's hosted Kick API, with channels, livestreams, clips, categories, search, and public mobile-app catalogues. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted Kick API. Access channels, livestreams, clips, categories, search, and public mobile-app catalogues. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=kick-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=kick-java-organization-homepage</organizationUrl></developer></developers>

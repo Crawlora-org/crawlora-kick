@@ -2,6 +2,8 @@
 
 The official Java client for Crawlora's hosted Kick API. It exposes 21 endpoints covering channels, livestreams, clips, categories, search, and public mobile-app catalogues. Requests use your `x-api-key`; the client does not connect to the upstream site directly.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-java-playground) · [Sign up](https://crawlora.net/signup?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-java-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-java-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=maven-central&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-java-pricing)
+
 ## Install
 
 ```xml

@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-kick"
   spec.version = Crawlora::Kick::VERSION
   spec.summary = "Kick API client for Crawlora (21 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Kick API. Covers channels, livestreams, clips, categories, search, and public mobile-app catalogues across 21 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Kick API. Access channels, livestreams, clips, categories, search, and public mobile-app catalogues. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

@@ -1,6 +1,6 @@
 {
   "name": "crawlora/kick",
-  "description": "Crawlora Kick API client with 21 endpoints for channels, livestreams, clips, categories, search, and public mobile-app catalogues",
+  "description": "PHP client for Crawlora's hosted Kick API. Access channels, livestreams, clips, categories, search, and public mobile-app catalogues.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -40,6 +40,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-kick",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-kick/blob/main/php/README.md"
   }
 }
