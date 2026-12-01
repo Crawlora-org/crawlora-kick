@@ -2,6 +2,8 @@
 
 Official Crawlora client packages for the hosted Kick API. Access 21 API endpoints covering channels, livestreams, clips, categories, search, and public mobile-app catalogues from JavaScript/TypeScript, Python, Go, Ruby, Java, PHP, and Rust. These clients call Crawlora's hosted API; they do not scrape Kick locally. Requests use your Crawlora account and `CRAWLORA_API_KEY`; service usage follows your account billing plan. Crawlora is independent from and not affiliated with or endorsed by Kick or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=github&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-repository-playground) · [Sign up](https://crawlora.net/signup?utm_source=github&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-repository-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=github&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-repository-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=github&utm_medium=referral&utm_campaign=platform-clients&utm_content=kick-repository-pricing)
+
 ## Language packages
 
 - JavaScript / TypeScript: [`@crawlora-org/kick`](javascript/README.md)

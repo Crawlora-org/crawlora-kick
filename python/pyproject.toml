@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-kick"
 version = "0.1.0"
-description = "Crawlora Kick API client with 21 endpoints for channels, livestreams, clips, categories, search, and public mobile-app catalogues"
+description = "Python client for Crawlora's hosted Kick API. Access channels, livestreams, clips, categories, search, and public mobile-app catalogues."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "kick", "kick-api", "kick-scraper", "kick-data", "kick-channels", "kick-livestreams", "kick-clips", "kick-categories", "kick-search"]
 requires-python = ">=3.10"
